@@ -4,7 +4,7 @@ Repo publik untuk auto-update + installer aplikasi **Konten Dokumentasi**
 (desktop Windows native, jendela aplikasi sendiri).
 
 - **Download installer (pengguna baru):**
-  https://github.com/Dewangganavyseal/Konten-Dokumentasi-Update/releases/download/v0.0.2/Konten-Dokumentasi-Setup.exe
+  https://github.com/Dewangganavyseal/Konten-Dokumentasi-Update/releases/latest
 - Release terbaru: https://github.com/Dewangganavyseal/Konten-Dokumentasi-Update/releases/latest
 - `Konten-Dokumentasi.exe` di Release adalah asset auto-update aplikasi
   (pengguna lama update dari dalam aplikasi, tidak perlu install ulang).
