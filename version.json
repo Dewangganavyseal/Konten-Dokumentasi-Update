@@ -1,1 +1,6 @@
-{"version": "0.0.5", "url": "https://github.com/Dewangganavyseal/Konten-Dokumentasi-Update/releases/download/v0.0.5/Konten-Dokumentasi.exe", "sha256": "af898940a9542995857b342d1c60a7478d201b33f24120a868d0d52ae6588a76", "notes": "v0.0.5: perbaiki error tikwm user/posts (code 0). Daftar video per bulan sekarang dari API web TikTok creator/item_list dengan cursor mulai akhir bulan terpilih, jadi video tanggal lama langsung terambil lengkap sebulan. Cadangan tikwm lalu embed, kegagalan dilaporkan apa adanya (HTTP/pesan layanan)."}
+{
+  "version": "0.0.6",
+  "url": "https://github.com/Dewangganavyseal/Konten-Dokumentasi-Update/releases/download/v0.0.6/Konten-Dokumentasi.exe",
+  "sha256": "bf7f61035263aa538c7aba2d4bd62c1a1a519c00af725110048fa30a32a7e29d",
+  "notes": "v0.0.6: input tanggal+bulan+tahun, video default uncheck semua, SKU per video di atas Play untuk Sheet dan nama file persis SKU, SKU bisa diedit di daftar download kanan (frame kecil + thumbnail), tombol Masukkan Sheet Semua di sebelah Download Semua."
+}
